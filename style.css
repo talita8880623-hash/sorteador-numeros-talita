@@ -13,6 +13,7 @@ body {
     justify-content: center;
 }
 
+
 body::before {
     background-image: url("img/code.png");
     background-repeat: no-repeat;
@@ -23,6 +24,7 @@ body::before {
     width: 100%;
     height: 100%;
     opacity: 0.4;
+    pointer-events: none;
 }
 
 .container {
